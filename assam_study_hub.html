@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102a64">
+<title>Assam Study Hub | Learn • Practice • Succeed</title>
+<style>
+:root{--navy:#102a64;--blue:#2457d6;--cyan:#eaf2ff;--ink:#17233c;--muted:#66738b;--bg:#f5f7fc;--white:#fff;--line:#e5eaf3;--gold:#f5b942;--green:#16865c;--shadow:0 12px 32px rgba(20,45,95,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}button,input{font:inherit}button{cursor:pointer}.topbar{background:var(--navy);color:#fff;padding:9px 5%;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.topbar span{opacity:.9}.navbar{background:#fff;border-bottom:1px solid var(--line);padding:14px 5%;display:flex;align-items:center;justify-content:space-between;gap:16px;position:sticky;top:0;z-index:10}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);font-weight:850;letter-spacing:.2px}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(145deg,#2866ed,#102a64);display:grid;place-items:center;color:#fff;font-size:22px;box-shadow:0 7px 15px #2457d633}.brand small{display:block;font-size:9px;color:var(--muted);letter-spacing:1.5px;margin-top:2px}.navlinks{display:flex;align-items:center;gap:22px}.navlinks a{color:#46536b;text-decoration:none;font-size:13px;font-weight:650}.nav-actions{display:flex;gap:8px;align-items:center}.btn{border:0;border-radius:11px;padding:10px 14px;font-weight:750;font-size:12px}.btn-light{background:#eef3ff;color:var(--blue)}.btn-primary{background:var(--blue);color:#fff;box-shadow:0 7px 15px #2457d633}.menu-btn{display:none;background:#eef3ff;color:var(--navy);border:0;border-radius:10px;padding:9px 12px}.hero{margin:25px auto 0;width:90%;max-width:1180px;border-radius:25px;overflow:hidden;background:radial-gradient(circle at 85% 20%,#477cf0 0,transparent 30%),linear-gradient(115deg,#102a64,#1c49a5 68%,#2866d8);color:#fff;padding:48px 5%;display:grid;grid-template-columns:1.25fr .75fr;gap:24px;align-items:center;position:relative}.eyebrow{display:inline-flex;align-items:center;gap:7px;background:#ffffff20;border:1px solid #ffffff38;border-radius:30px;padding:7px 12px;font-size:11px;font-weight:750;letter-spacing:.5px}.hero h1{font-size:clamp(32px,5vw,55px);line-height:1.08;margin:18px 0 13px;max-width:650px;letter-spacing:-1.5px}.hero h1 em{font-style:normal;color:#a9c6ff}.hero p{color:#e0eaff;line-height:1.7;max-width:560px;font-size:14px}.hero-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:23px}.hero .btn{padding:13px 17px;font-size:13px}.btn-white{background:#fff;color:var(--navy)}.btn-outline{background:#ffffff12;border:1px solid #ffffff66;color:#fff}.hero-art{display:grid;place-items:center;min-height:210px}.book-stack{width:210px;height:180px;position:relative}.book{position:absolute;width:150px;height:105px;border-radius:13px;box-shadow:0 15px 25px #071a4d55;display:grid;place-items:center;font-size:36px;border:1px solid #ffffff55}.book.one{background:linear-gradient(140deg,#f6c65b,#e99430);left:8px;top:18px;transform:rotate(-10deg)}.book.two{background:linear-gradient(140deg,#63d6c0,#168e9a);right:0;top:45px;transform:rotate(9deg)}.book.three{background:linear-gradient(140deg,#fff,#dbe7ff);left:35px;top:75px;transform:rotate(-2deg);color:var(--blue)}.stats{width:90%;max-width:1180px;margin:17px auto;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.stat{background:#fff;border:1px solid var(--line);border-radius:15px;padding:15px 17px;display:flex;align-items:center;gap:12px}.stat-icon{width:38px;height:38px;border-radius:12px;background:#edf3ff;display:grid;place-items:center;font-size:18px}.stat strong{display:block;font-size:18px;color:var(--navy)}.stat small{color:var(--muted);font-size:11px}.section{width:90%;max-width:1180px;margin:42px auto}.section-head{display:flex;justify-content:space-between;align-items:end;gap:14px;margin-bottom:18px}.kicker{color:var(--blue);font-size:10px;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}.section h2{margin:6px 0 0;font-size:25px;letter-spacing:-.5px}.sub{color:var(--muted);font-size:13px;margin:7px 0 0}.categories{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.category{border:1px solid var(--line);background:#fff;border-radius:16px;padding:17px 12px;text-align:left;transition:.2s;color:var(--ink)}.category:hover,.category.active{border-color:#8eafff;box-shadow:var(--shadow);transform:translateY(-2px)}.category.active{background:#f0f5ff}.cat-icon{width:42px;height:42px;border-radius:13px;background:#edf3ff;display:grid;place-items:center;font-size:21px;margin-bottom:13px}.category strong{display:block;font-size:13px}.category small{display:block;color:var(--muted);font-size:10px;margin-top:5px;line-height:1.4}.resource-tools{display:flex;gap:10px;align-items:center;margin-bottom:16px;flex-wrap:wrap}.searchbox{position:relative;flex:1;min-width:190px}.searchbox input{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px 14px 12px 40px;background:#fff;outline:none;font-size:13px}.searchbox input:focus{border-color:#86a8ff;box-shadow:0 0 0 3px #2457d615}.searchbox span{position:absolute;left:14px;top:10px;color:#8490a6}.filter{border:1px solid var(--line);background:#fff;border-radius:11px;padding:11px 13px;color:#47546d;font-size:12px;font-weight:650}.resource-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.resource{background:#fff;border:1px solid var(--line);border-radius:16px;padding:17px;box-shadow:0 4px 15px #152b5506;display:flex;flex-direction:column;min-height:205px}.resource-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.pill{font-size:10px;font-weight:800;border-radius:30px;padding:6px 9px;background:#edf3ff;color:var(--blue)}.pill.premium{background:#fff4d9;color:#946000}.resource h3{font-size:15px;margin:15px 0 7px}.resource p{font-size:12px;line-height:1.55;color:var(--muted);margin:0 0 15px}.resource-bottom{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px}.resource-bottom small{color:var(--muted);font-size:10px}.open-btn{background:#edf3ff;color:var(--blue);border:0;border-radius:9px;padding:9px 12px;font-size:11px;font-weight:800}.empty{grid-column:1/-1;background:#fff;border:1px dashed #cbd5e5;padding:28px;text-align:center;border-radius:14px;color:var(--muted);font-size:13px}.premium-banner{background:linear-gradient(110deg,#152e68,#345fd0);color:#fff;border-radius:20px;padding:25px 28px;display:flex;align-items:center;justify-content:space-between;gap:18px}.premium-banner h2{font-size:22px;margin:0 0 7px}.premium-banner p{font-size:12px;color:#e0e9ff;margin:0;line-height:1.6}.premium-banner .btn{background:#ffd36b;color:#493000;white-space:nowrap}.notice{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);padding:14px 16px;border-radius:10px;color:#56627a;font-size:11px;line-height:1.6;margin-top:16px}.footer{background:#0d214e;color:#d9e4ff;padding:32px 5%;margin-top:50px}.footer-inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer p{font-size:11px;color:#b8c8ec;line-height:1.7;max-width:420px}.footer small{color:#9eb2df;font-size:10px}.modal{display:none;position:fixed;inset:0;background:#07163399;z-index:30;padding:18px;align-items:center;justify-content:center}.modal.show{display:flex}.modal-card{background:#fff;border-radius:18px;padding:22px;max-width:420px;width:100%;box-shadow:var(--shadow)}.modal-card h3{margin:0 0 8px}.modal-card p{color:var(--muted);font-size:13px;line-height:1.6}.modal-actions{display:flex;justify-content:end;gap:8px;margin-top:18px}
+@media(max-width:850px){.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:#fff;padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.show{display:flex}.menu-btn{display:block}.categories{grid-template-columns:repeat(3,1fr)}.hero{grid-template-columns:1fr}.hero-art{display:none}.stats{grid-template-columns:repeat(2,1fr)}.resource-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.topbar{padding:8px 5%;font-size:10px}.navbar{padding:11px 5%}.brand{font-size:13px}.logo{width:37px;height:37px}.nav-actions .btn{padding:9px 10px}.hero{margin-top:14px;padding:31px 23px;border-radius:19px}.hero h1{font-size:35px}.hero p{font-size:12px}.stats{gap:8px}.stat{padding:11px;gap:8px}.stat strong{font-size:16px}.stat small{font-size:9px}.section{margin:32px auto}.section h2{font-size:21px}.categories{grid-template-columns:repeat(2,1fr);gap:9px}.category{padding:13px 11px}.resource-grid{grid-template-columns:1fr}.resource{min-height:180px}.section-head{align-items:flex-start;flex-direction:column}.premium-banner{padding:20px;align-items:flex-start;flex-direction:column}.premium-banner h2{font-size:19px}}
+</style>
+</head>
+<body>
+<div class="topbar"><span>📚 Assam's learning space • অসমৰ শিক্ষাৰ্থীৰ বাবে</span><span>Learn • Practice • Succeed</span></div>
+<header class="navbar">
+  <a class="brand" href="#">
+    <span class="logo">🎓</span>
+    <span>ASSAM STUDY HUB<small>LEARN • PRACTICE • SUCCEED</small></span>
+  </a>
+  <nav class="navlinks" id="navlinks">
+    <a href="#home" data-en="Home" data-as="হোম">Home</a>
+    <a href="#categories" data-en="Exams" data-as="পৰীক্ষা">Exams</a>
+    <a href="#resources" data-en="Study Materials" data-as="পঢ়াৰ সামগ্ৰী">Study Materials</a>
+    <a href="#premium" data-en="Premium" data-as="প্ৰিমিয়াম">Premium</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="btn btn-light" id="langBtn" onclick="toggleLanguage()">অসমীয়া</button>
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+  </div>
+</header>
+
+<main id="home">
+<section class="hero">
+  <div>
+    <span class="eyebrow" data-en="✦ YOUR LEARNING JOURNEY STARTS HERE" data-as="✦ আপোনাৰ শিক্ষাৰ যাত্ৰা ইয়াৰ পৰাই আৰম্ভ">✦ YOUR LEARNING JOURNEY STARTS HERE</span>
+    <h1 data-en="Learn Today.<br><em>Lead Tomorrow.</em>" data-as="আজিৰ শিক্ষা।<br><em>কাইলৈৰ নেতৃত্ব।</em>">Learn Today.<br><em>Lead Tomorrow.</em></h1>
+    <p data-en="Quality notes, previous-year questions and exam resources for students across Assam — all in one place." data-as="অসমৰ শিক্ষাৰ্থীসকলৰ বাবে উন্নতমানৰ টোকা, পূৰ্বৰ বছৰৰ প্ৰশ্নকাকত আৰু পৰীক্ষাৰ সামগ্ৰী — সকলো একে ঠাইতে।">Quality notes, previous-year questions and exam resources for students across Assam — all in one place.</p>
+    <div class="hero-buttons">
+      <a class="btn btn-white" href="#resources" data-en="Explore Resources →" data-as="পঢ়াৰ সামগ্ৰী চাওক →">Explore Resources →</a>
+      <a class="btn btn-outline" href="#categories" data-en="Browse Exams" data-as="পৰীক্ষাসমূহ চাওক">Browse Exams</a>
+    </div>
+  </div>
+  <div class="hero-art" aria-hidden="true"><div class="book-stack"><div class="book one">📘</div><div class="book two">✏️</div><div class="book three">🎓</div></div></div>
+</section>
+
+<section class="stats">
+  <div class="stat"><div class="stat-icon">📖</div><div><strong>Study Notes</strong><small data-en="Topic-wise learning" data-as="বিষয় অনুসৰি অধ্যয়ন">Topic-wise learning</small></div></div>
+  <div class="stat"><div class="stat-icon">📝</div><div><strong>PYQ Bank</strong><small data-en="Practice past papers" data-as="পুৰণি প্ৰশ্নকাকত অনুশীলন">Practice past papers</small></div></div>
+  <div class="stat"><div class="stat-icon">🎯</div><div><strong>Exam Prep</strong><small data-en="Prepare with focus" data-as="মনোযোগেৰে প্ৰস্তুতি">Prepare with focus</small></div></div>
+  <div class="stat"><div class="stat-icon">🌐</div><div><strong>Two Languages</strong><small data-en="English & Assamese" data-as="ইংৰাজী আৰু অসমীয়া">English & Assamese</small></div></div>
+</section>
+
+<section class="section" id="categories">
+  <div class="section-head"><div><div class="kicker" data-en="FIND YOUR PATH" data-as="আপোনাৰ লক্ষ্য বাছনি কৰক">FIND YOUR PATH</div><h2 data-en="Explore Exam Categories" data-as="পৰীক্ষাৰ শ্ৰেণীসমূহ">Explore Exam Categories</h2><p class="sub" data-en="Choose your learning level and get started." data-as="আপোনাৰ শ্ৰেণী বা পৰীক্ষা বাছনি কৰি আৰম্ভ কৰক।">Choose your learning level and get started.</p></div></div>
+  <div class="categories" id="categoryList">
+    <button class="category active" data-category="All" onclick="chooseCategory('All',this)"><span class="cat-icon">🌟</span><strong data-en="All Resources" data-as="সকলো সামগ্ৰী">All Resources</strong><small data-en="Explore everything" data-as="সকলো চাওক">Explore everything</small></button>
+    <button class="category" data-category="School" onclick="chooseCategory('School',this)"><span class="cat-icon">🏫</span><strong data-en="School (VI–X)" data-as="বিদ্যালয় (VI–X)">School (VI–X)</strong><small data-en="Classes 6 to 10" data-as="ষষ্ঠৰ পৰা দশম শ্ৰেণী">Classes 6 to 10</small></button>
+    <button class="category" data-category="HS" onclick="chooseCategory('HS',this)"><span class="cat-icon">🎒</span><strong data-en="HS (XI–XII)" data-as="উচ্চতৰ মাধ্যমিক (XI–XII)">HS (XI–XII)</strong><small data-en="Arts • Science • Commerce" data-as="কলা • বিজ্ঞান • বাণিজ্য">Arts • Science • Commerce</small></button>
+    <button class="category" data-category="NEET" onclick="chooseCategory('NEET',this)"><span class="cat-icon">🧬</span><strong>NEET</strong><small data-en="Medical entrance" data-as="চিকিৎসা প্ৰৱেশ পৰীক্ষা">Medical entrance</small></button>
+    <button class="category" data-category="JEE" onclick="chooseCategory('JEE',this)"><span class="cat-icon">⚙️</span><strong>JEE</strong><small data-en="Engineering entrance" data-as=" অভিযান্ত্ৰিক প্ৰৱেশ পৰীক্ষা">Engineering entrance</small></button>
+    <button class="category" data-category="Govt" onclick="chooseCategory('Govt',this)"><span class="cat-icon">🏛️</span><strong data-en="Govt. Exams" data-as="চৰকাৰী পৰীক্ষা">Govt. Exams</strong><small>ADRE • APSC • SSC</small></button>
+  </div>
+</section>
+
+<section class="section" id="resources">
+  <div class="section-head"><div><div class="kicker" data-en="LEARN SMARTER" data-as="স্মাৰ্টভাৱে শিকক">LEARN SMARTER</div><h2 data-en="Study Materials" data-as="পঢ়াৰ সামগ্ৰী">Study Materials</h2><p class="sub" data-en="Search notes, PYQs and practice resources." data-as="টোকা, পূৰ্বৰ প্ৰশ্নকাকত আৰু অনুশীলনৰ সামগ্ৰী বিচাৰক।">Search notes, PYQs and practice resources.</p></div></div>
+  <div class="resource-tools">
+    <div class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="Search subjects, exams or topics..." oninput="renderResources()"></div>
+    <select class="filter" id="typeFilter" onchange="renderResources()"><option value="All">All types</option><option value="Notes">Notes</option><option value="PYQ">PYQ</option><option value="Practice">Practice</option></select>
+    <select class="filter" id="accessFilter" onchange="renderResources()"><option value="All">Free & Premium</option><option value="Free">Free only</option><option value="Premium">Premium only</option></select>
+  </div>
+  <div class="resource-grid" id="resourceGrid"></div>
+  <div class="notice" data-en="Demo library: these are sample resource listings. Replace them with verified notes and question papers you have permission to share. No PDF downloads are attached yet." data-as="নমুনা লাইব্ৰেৰী: এইবোৰ উদাহৰণমূলক সামগ্ৰীৰ তালিকা। অনুমতি থকা আৰু পৰীক্ষা কৰা টোকা তথা প্ৰশ্নকাকত যোগ কৰক। বৰ্তমান কোনো PDF সংলগ্ন কৰা হোৱা নাই।">Demo library: these are sample resource listings. Replace them with verified notes and question papers you have permission to share. No PDF downloads are attached yet.</div>
+</section>
+
+<section class="section" id="premium">
+  <div class="premium-banner">
+    <div><h2 data-en="Take your preparation further." data-as="আপোনাৰ প্ৰস্তুতিক আৰু আগুৱাই নিয়ক।">Take your preparation further.</h2><p data-en="Premium study packs, structured practice and focused preparation — coming soon." data-as="প্ৰিমিয়াম অধ্যয়ন পেক, পৰিকল্পিত অনুশীলন আৰু লক্ষ্যভিত্তিক প্ৰস্তুতি — অতি সোনকালে আহি আছে।">Premium study packs, structured practice and focused preparation — coming soon.</p></div>
+    <button class="btn" onclick="showInfo('Premium access','Premium access is a demo in this first version. Secure accounts and payment integration will be added later.')">Explore Premium ✦</button>
+  </div>
+</section>
+</main>
+
+<footer class="footer"><div class="footer-inner"><div><a class="brand" href="#" style="color:#fff"><span class="logo">🎓</span><span>ASSAM STUDY HUB<small style="color:#b8c8ec">LEARN • PRACTICE • SUCCEED</small></span></a><p data-en="A learning platform concept created to help students across Assam find useful study resources in one place." data-as="অসমৰ শিক্ষাৰ্থীসকলক একে ঠাইতে উপযোগী অধ্যয়নৰ সামগ্ৰী বিচাৰি পোৱাত সহায় কৰিবলৈ নিৰ্মিত এক শিক্ষামূলক মঞ্চ।">A learning platform concept created to help students across Assam find useful study resources in one place.</p></div><div><strong>Explore</strong><p><a href="#categories" style="color:#d9e4ff">Exam Categories</a><br><a href="#resources" style="color:#d9e4ff">Study Materials</a><br><a href="#premium" style="color:#d9e4ff">Premium</a></p></div></div><div style="max-width:1180px;margin:20px auto 0;border-top:1px solid #ffffff22;padding-top:14px"><small>© 2026 Assam Study Hub • Built for learners in Assam</small></div></footer>
+
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-card"><h3 id="modalTitle">Information</h3><p id="modalText"></p><div class="modal-actions"><button class="btn btn-light" onclick="closeInfo()">Close</button></div></div></div>
+<script>
+const resources = [
+ {title:"Class 10 Mathematics — Formula Notes",category:"School",type:"Notes",access:"Free",desc:"A sample topic-wise formula revision resource for HSLC preparation.",tag:"HSLC • Mathematics"},
+ {title:"HSLC Science — Previous Year Questions",category:"School",type:"PYQ",access:"Free",desc:"A sample listing for chapter-wise science question practice.",tag:"HSLC • Science"},
+ {title:"Class 9 General Science — Practice Set",category:"School",type:"Practice",access:"Premium",desc:"A sample practice pack listing for concept revision.",tag:"Class IX • Science"},
+ {title:"HS Physics — Mechanics Revision Notes",category:"HS",type:"Notes",access:"Free",desc:"A sample revision resource covering motion and mechanics.",tag:"HS • Physics"},
+ {title:"HS Chemistry — Important Questions",category:"HS",type:"PYQ",access:"Premium",desc:"A sample question collection listing for exam preparation.",tag:"HS • Chemistry"},
+ {title:"NEET Biology — Human Physiology",category:"NEET",type:"Notes",access:"Free",desc:"A sample topic guide listing for biology revision.",tag:"NEET • Biology"},
+ {title:"NEET Physics — Daily Practice Questions",category:"NEET",type:"Practice",access:"Premium",desc:"A sample practice pack listing for numerical problem solving.",tag:"NEET • Physics"},
+ {title:"JEE Mathematics — Coordinate Geometry",category:"JEE",type:"Notes",access:"Free",desc:"A sample formula and concept revision resource.",tag:"JEE • Mathematics"},
+ {title:"JEE Physics — Previous Year Questions",category:"JEE",type:"PYQ",access:"Premium",desc:"A sample previous-year question resource listing.",tag:"JEE • Physics"},
+ {title:"ADRE — General Knowledge Practice",category:"Govt",type:"Practice",access:"Free",desc:"A sample general knowledge practice resource for Assam exams.",tag:"ADRE • GK"},
+ {title:"APSC — Assam History Notes",category:"Govt",type:"Notes",access:"Premium",desc:"A sample topic-based notes listing for Assam history.",tag:"APSC • History"},
+ {title:"SSC — Quantitative Aptitude PYQ",category:"Govt",type:"PYQ",access:"Free",desc:"A sample quantitative aptitude question practice listing.",tag:"SSC • Mathematics"}
+];
+let selectedCategory="All", language="en";
+function renderResources(){
+ const q=document.getElementById("searchInput").value.toLowerCase().trim();
+ const type=document.getElementById("typeFilter").value, access=document.getElementById("accessFilter").value;
+ const list=resources.filter(r=>(selectedCategory==="All"||r.category===selectedCategory)&&(type==="All"||r.type===type)&&(access==="All"||r.access===access)&&(r.title+" "+r.desc+" "+r.tag).toLowerCase().includes(q));
+ const grid=document.getElementById("resourceGrid");
+ if(!list.length){grid.innerHTML='<div class="empty">No matching resources found. Try another search or filter.</div>';return}
+ grid.innerHTML=list.map(r=>`<article class="resource"><div class="resource-top"><span class="pill">${r.type}</span><span class="pill ${r.access==="Premium"?"premium":""}">${r.access==="Premium"?"✦ Premium":"✓ Free"}</span></div><h3>${escapeHTML(r.title)}</h3><p>${escapeHTML(r.desc)}</p><div class="resource-bottom"><small>${escapeHTML(r.tag)}</small><button class="open-btn" onclick="openResource('${r.access}','${escapeHTML(r.title)}')">${r.access==="Premium"?"View details":"View details"} →</button></div></article>`).join("");
+}
+function escapeHTML(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function chooseCategory(cat,el){selectedCategory=cat;document.querySelectorAll(".category").forEach(b=>b.classList.remove("active"));el.classList.add("active");renderResources();document.getElementById("resources").scrollIntoView({behavior:"smooth"})}
+function openResource(access,title){if(access==="Premium"){showInfo("Premium resource",`“${title}” is marked as premium in this demo. Secure sign-in and payment are not enabled yet.`)}else{showInfo("Sample resource",`“${title}” is a sample listing. Add your verified PDF or resource link to make this item downloadable.`)}}
+function showInfo(title,text){document.getElementById("modalTitle").textContent=title;document.getElementById("modalText").textContent=text;document.getElementById("infoModal").classList.add("show")}
+function closeInfo(){document.getElementById("infoModal").classList.remove("show")}
+function toggleMenu(){document.getElementById("navlinks").classList.toggle("show")}
+function toggleLanguage(){
+ language=language==="en"?"as":"en";
+ document.documentElement.lang=language==="en"?"en":"as";
+ document.getElementById("langBtn").textContent=language==="en"?"অসমীয়া":"English";
+ document.querySelectorAll("[data-en]").forEach(el=>{el.innerHTML=el.getAttribute(language==="en"?"data-en":"data-as")});
+ document.getElementById("searchInput").placeholder=language==="en"?"Search subjects, exams or topics...":"বিষয়, পৰীক্ষা বা অধ্যায় বিচাৰক...";
+}
+document.getElementById("infoModal").addEventListener("click",e=>{if(e.target.id==="infoModal")closeInfo()});
+renderResources();
+</script>
+</body>
+</html>
